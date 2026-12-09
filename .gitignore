@@ -1,0 +1,6 @@
+.DS_Store
+renders/
+*.mp3
+*.mp4
+*.webm
+.claude/
