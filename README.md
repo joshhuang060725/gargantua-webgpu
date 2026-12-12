@@ -2,6 +2,14 @@
 
 在瀏覽器裡即時光線追蹤的黑洞桌布：Schwarzschild 零測地線、Novikov–Thorne 吸積盤（黑體色溫＋都卜勒／重力頻移）、會反射黑洞的水面，以及一位朝黑洞走去的宇航員。可以輸出 4K / 8K PNG，也能輸出無縫循環影片。
 
+## 桌布下載
+
+不想自己渲染的話，可以直接下載成品（PNG，每像素 1024 次取樣）。點圖片開啟原始檔：
+
+| 電腦 3840×2160 | iPad 橫向 3840×2880 | iPhone 1290×2796 |
+|---|---|---|
+| [![電腦桌布](wallpapers/preview/desktop.jpg)](wallpapers/gargantua_desktop_3840x2160.png) | [![iPad 桌布](wallpapers/preview/ipad.jpg)](wallpapers/gargantua_ipad_3840x2880.png) | [![iPhone 桌布](wallpapers/preview/iphone.jpg)](wallpapers/gargantua_iphone_1290x2796.png) |
+
 ## 執行
 
 用 `serve.py` 啟動（除了靜態檔案，它也接收網頁上傳到 `renders/` 的輸出檔）：
