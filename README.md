@@ -10,6 +10,8 @@
 |---|---|---|
 | [![電腦桌布](wallpapers/preview/desktop.jpg)](wallpapers/gargantua_desktop_3840x2160.png) | [![iPad 桌布](wallpapers/preview/ipad.jpg)](wallpapers/gargantua_ipad_3840x2880.png) | [![iPhone 桌布](wallpapers/preview/iphone.jpg)](wallpapers/gargantua_iphone_1290x2796.png) |
 
+動態桌布：[下載 4K 影片](https://github.com/joshhuang060725/gargantua-webgpu/releases/download/v1.0/gargantua_mac_wallpaper_loop_3840x2160.mp4)（16 秒無縫循環，無聲，81 MB）。macOS 需搭配第三方影片桌布 App。
+
 ## 執行
 
 用 `serve.py` 啟動（除了靜態檔案，它也接收網頁上傳到 `renders/` 的輸出檔）：
